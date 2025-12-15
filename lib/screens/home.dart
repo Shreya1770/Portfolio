@@ -2,11 +2,11 @@ import 'package:flutter/material.dart';
 
 class Home extends StatefulWidget {
   // This property must be final
-  final VoidCallback onThemeToggle;
+  
 
   // REMOVED 'const' because onThemeToggle is a function (not constant)
   // and Home is a StatefulWidget (mutable).
-  Home({super.key, required this.onThemeToggle});
+  Home({super.key});
 
   @override
   State<Home> createState() => _HomeState();
@@ -17,16 +17,7 @@ class _HomeState extends State<Home> {
   Widget build(BuildContext context) {
     final currentColorScheme = Theme.of(context).colorScheme;
     return Scaffold(
-      appBar: AppBar(
-       
-        actions: [
-          IconButton(
-            icon: const Icon(Icons.brightness_6),
-            // Calls the function passed from main.dart
-            onPressed: widget.onThemeToggle,
-          ),
-        ],
-      ),
+      
       body: Stack(
         clipBehavior: Clip.none,
         children: 

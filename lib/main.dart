@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 // These imports MUST match the paths in your project
-import 'package:portfolio/home.dart';
+
 import 'package:portfolio/colortheme.dart';
+import 'package:portfolio/screens/dashboard.dart';
 
 void main() {
   runApp(const MyApp());
@@ -29,7 +30,7 @@ class _MyAppState extends State<MyApp> {
       themeMode: isDarkTheme ? ThemeMode.dark : ThemeMode.light,
       
       // Creating the Home widget instance (NO 'const' HERE)
-      home: Home(
+      home: Dashboard(
         // Passing the function to toggle the theme
         onThemeToggle: () {
           setState(() {
