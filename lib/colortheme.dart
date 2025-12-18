@@ -36,7 +36,8 @@ class MyTheme {
       background: Color(0xFF0F172A),
       onBackground: Color(0xFFE5E7EB),
       surface: Color(0xFF1E293B),
-      onSurface: Color(0xFFE5E7EB),
+      onSurface: Color(0xFFE5E7EB)
+,
     ),
     appBarTheme: const AppBarTheme(
       backgroundColor: Color(0xFF1E293B),

@@ -1,22 +1,19 @@
 import 'package:flutter/material.dart';
 
-class Home extends StatefulWidget {
-  // This property must be final
-  
+class ProfilePage extends StatefulWidget {
 
-  // REMOVED 'const' because onThemeToggle is a function (not constant)
-  // and Home is a StatefulWidget (mutable).
-  Home({super.key});
+  ProfilePage({super.key});
 
   @override
-  State<Home> createState() => _HomeState();
+  State<ProfilePage> createState() => _HomeState();
 }
 
-class _HomeState extends State<Home> {
+class _HomeState extends State<ProfilePage> {
   @override
   Widget build(BuildContext context) {
     final currentColorScheme = Theme.of(context).colorScheme;
     return Scaffold(
+      appBar: AppBar(),
       
       body: Stack(
         clipBehavior: Clip.none,

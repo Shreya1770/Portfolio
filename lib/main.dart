@@ -3,6 +3,10 @@ import 'package:flutter/material.dart';
 
 import 'package:portfolio/colortheme.dart';
 import 'package:portfolio/screens/dashboard.dart';
+import 'package:portfolio/screens/Profile_Page.dart';
+import 'package:portfolio/screens/hobbies_page.dart';
+
+
 
 void main() {
   runApp(const MyApp());
@@ -22,6 +26,10 @@ class _MyAppState extends State<MyApp> {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
+      routes: {
+        '/ProfilePage':(context)=> ProfilePage(),
+        '/HobbiesPage':(context)=> HobbiesPage(),
+      },
       title: 'Portfolio App',
       
       // Accessing the static themes from colortheme.dart
@@ -38,6 +46,7 @@ class _MyAppState extends State<MyApp> {
           });
         },
       ),
+    
     );
   }
 }
