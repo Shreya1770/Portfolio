@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:portfolio/colortheme.dart';
 import 'package:portfolio/screens/dashboard.dart';
 import 'package:portfolio/screens/Profile_Page.dart';
+import 'package:portfolio/screens/favouritefood_page.dart';
 import 'package:portfolio/screens/hobbies_page.dart';
 
 
@@ -29,6 +30,7 @@ class _MyAppState extends State<MyApp> {
       routes: {
         '/ProfilePage':(context)=> ProfilePage(),
         '/HobbiesPage':(context)=> HobbiesPage(),
+        '/food':(context)=>food(),
       },
       title: 'Portfolio App',
       

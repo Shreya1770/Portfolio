@@ -131,7 +131,9 @@ class _DashboardState extends State<Dashboard> {
                             child: DashboardCard(
                               icon: Icons.fastfood, 
                             title: 'Favourite Food',
-                             onTap: (){}
+                             onTap: (){
+                              Navigator.pushNamed(context, '/food');
+                             }
                             ),
                           ),
                           ),

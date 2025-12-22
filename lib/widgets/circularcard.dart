@@ -13,7 +13,7 @@ class Circularcard extends StatelessWidget {
     return Card(
       elevation: 6.0,
       
-      color: Theme.of(context).colorScheme.onPrimary,
+      color: Theme.of(context).colorScheme.surface,
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
